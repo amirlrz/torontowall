@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-xs: 350px;
+  --breakpoint-xs2: 430px;
+  --breakpoint-lg: 1520px;
+}
+
+:root {
+  --background: #f8f7f4;
+  --foreground: #1c1f2a;
+  --primary: #1d3557;
+  --primary-foreground: #ffffff;
+  --secondary: #b8860b;
+  --secondary-foreground: #1c1f2a;
+  --accent: #c89b6d;
+  --accent-foreground: #1c1f2a;
+  --muted: #ece8e1;
+  --muted-foreground: #6b6f7b;
+  --border: #e2ddd2;
+  --card: #ffffff;
+  --card-foreground: #1c1f2a;
+  --destructive: #b3261e;
+  --destructive-foreground: #ffffff;
+}
+
+:root[data-theme="dark"] {
+  --background: #14161f;
+  --foreground: #ece8e1;
+  --primary: #3a5a85;
+  --primary-foreground: #ffffff;
+  --secondary: #c89b6d;
+  --secondary-foreground: #14161f;
+  --accent: #c89b6d;
+  --accent-foreground: #14161f;
+  --muted: #1f2230;
+  --muted-foreground: #9a9eac;
+  --border: #2c2f3d;
+  --card: #1c1f2a;
+  --card-foreground: #ece8e1;
+  --destructive: #e25c52;
+  --destructive-foreground: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+  font-family: var(--font-en), Arial, Helvetica, sans-serif;
+  direction: ltr;
+}
+html[lang="fa"] body {
+  font-family: var(--font-fa), Tahoma, sans-serif;
+}
+::selection { background-color: var(--primary); color: var(--primary-foreground); }
+html { transition: background-color 0.3s ease, color 0.3s ease; }
+img, svg, video { max-width: 100%; height: auto; }
+button, a { -webkit-tap-highlight-color: transparent; }
